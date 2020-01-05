@@ -15,5 +15,6 @@ Use Cases
 
 [Test Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Test-Cluster-Setup)
 * [Hadoop Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Hadoop-Cluster-Setup)
+* [Edge Node Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Edge-Node-Setup)
 
 
