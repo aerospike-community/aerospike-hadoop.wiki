@@ -22,7 +22,6 @@ Use Cases
 [Examples Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Examples-Overview)
 * [Load Test Data](https://github.com/aerospike-community/aerospike-hadoop/wiki/Load-Test-Data)
 * [Job Driver Configuration](https://github.com/aerospike-community/aerospike-hadoop/wiki/Job-Driver-Configuration)
-* [Job Driver Configuration](https://github.com/aerospike-community/aerospike-hadoop/wiki/Job-Driver-Configuration)
 * [Word Count Input](https://github.com/aerospike-community/aerospike-hadoop/wiki/Word-Count-Input)
 * [Word Count Output](https://github.com/aerospike-community/aerospike-hadoop/wiki/Word-Count-Output)
 * [Aggregation Input](https://github.com/aerospike-community/aerospike-hadoop/wiki/Aggregation-Input)
