@@ -4,11 +4,11 @@ Hadoop Ecosystem. Additionally, they also provide
 [instructions](http://hadoop.apache.org/docs/r2.7.0/hadoop-project-dist/hadoop-common/ClusterSetup.html)
 to set up an Apache Hadoop cluster. In our Hands On section, we provide
 step by step [instructions to set up a 3-node Apache Hadoop
-Cluster](/docs/connectors/community/ashadoop/handson/hadoopClusterSetup.html)
+Cluster](https://github.com/aerospike-community/aerospike-hadoop/wiki/Hadoop-Cluster-Setup)
 along with a [instructions to set up a 4th node as an Edge
-Node](/docs/connectors/community/ashadoop/handson/hadoopEdgeNodeSetup.html)
+Node](https://github.com/aerospike-community/aerospike-hadoop/wiki/Edge-Node-Setup)
 to access the cluster. A brief introduction to [Hadoop
-CLI](/docs/connectors/community/ashadoop/handson/hadoopCLI.html) is also
+CLI](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-CLI) is also
 provided.
 
 ## Apache Hadoop Ecosystem
