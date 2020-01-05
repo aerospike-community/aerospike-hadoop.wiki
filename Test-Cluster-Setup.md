@@ -1,4 +1,4 @@
-In the following sections, we describe in detail how to use the
+In the following sections, we describe in detail how to test the
 Aerospike Hadoop Map-Reduce Connector.
 
 ### Apache Hadoop Cluster
