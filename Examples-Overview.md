@@ -117,7 +117,8 @@ and write result to new set in Aerospike.
 [Explore this example
 further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/External-Join)
 
+#### Setup
 Before we can get into building and running these examples from the
 source code, we need a standalone Apache Hadoop multi-node cluster,
-accessible from an edge node. In the following sections, we will achieve
-this topology and configuration.
+accessible from an edge node. In the [Test Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Test-Cluster-Setup)
+sections, we will achieve this topology and configuration.
