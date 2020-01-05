@@ -16,7 +16,7 @@ $hadoop fs -cat /tmp/output/part*|more
 ```
 
 [Explore this example
-further.](/docs/connectors/community/ashadoop/handson/examples/wordCountInput.html)
+further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/Word-Count-Input)
 
 ### Word count output to Aerospike
 
@@ -35,7 +35,7 @@ results to Aerospike.
 ```
 
 [Explore this example
-further.](/docs/connectors/community/ashadoop/handson/examples/wordCountOutput.html)
+further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/Word-Count-Output)
 
 ### Aggregating Integers
 
@@ -52,7 +52,7 @@ max and sum for each key. Write aggregation results to HDFS.
 ```
 
 [Explore this example
-further.](/docs/connectors/community/ashadoop/handson/examples/aggInput.html)
+further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/Aggregation-Input)
 
 ### Sessionization & Joining
 
@@ -115,7 +115,7 @@ and write result to new set in Aerospike.
 ```
 
 [Explore this example
-further.](/docs/connectors/community/ashadoop/handson/examples/externalJoin.html)
+further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/External-Join)
 
 Before we can get into building and running these examples from the
 source code, we need a standalone Apache Hadoop multi-node cluster,
