@@ -10,7 +10,7 @@ Use Cases
 
 [Apache Hadoop Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-Overview)
 * [Map-Reduce Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Map-Reduce-Overview)
-* [Apache Hadoop CLI)(https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-CLI)
+* [Apache Hadoop CLI](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-CLI)
 * [Connector Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Connector-Overview)
 
 [Test Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Test-Cluster-Setup)
