@@ -39,9 +39,7 @@ incremental updates from machine learning algorithms running on
 enterprise wide data and providing operational data for models feeding
 real time web applications.
 
-<center>
-![AerospikeInHadoop](https://user-images.githubusercontent.com/133497/71773591-5a5b3680-2f14-11ea-9603-d565b6426872.png)
-</center>
+![Aerospike In  the Hadoop Ecosystem](https://user-images.githubusercontent.com/133497/71773591-5a5b3680-2f14-11ea-9603-d565b6426872.png)
 
 ## Advantage of using Aerospike in a Hadoop Ecosystem
 
