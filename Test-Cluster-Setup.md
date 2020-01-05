@@ -3,7 +3,7 @@ Aerospike Hadoop Map-Reduce Connector.
 
 ### Apache Hadoop Cluster
 
-We will start by installing a 3 node standalone Apache Hadoop cluster.
+We will start by [installing a 3 node standalone Apache Hadoop cluster](https://github.com/aerospike-community/aerospike-hadoop/wiki/Hadoop-Cluster-Setup).
 
 ### Edge Node
 
