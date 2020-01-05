@@ -18,8 +18,8 @@ though in production, Aerospike should be its own cluster.
 
 ### Hadoop Connector
 
-On the 4th Edge Node, we will also install the Aerospike Hadoop
-Connector.
+On the 4th Edge Node, we will also [install the Aerospike Hadoop
+Connector](https://github.com/aerospike-community/aerospike-hadoop/wiki/Connector-Setup).
 
 ### Users on Hadoop Cluster and Edge Node
 
