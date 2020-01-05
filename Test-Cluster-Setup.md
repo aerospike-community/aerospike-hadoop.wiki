@@ -12,9 +12,9 @@ the Apache Hadoop cluster and run map-reduce jobs on it.
 
 ### Aerospike Server
 
-To minimize the number of nodes deployed, we will also install the
-Aerospike server on the Edge Node, though in production, Aerospike
-should be its own cluster.
+To minimize the number of nodes deployed, we will also 
+[install the Aerospike server on the Edge Node](https://github.com/aerospike-community/aerospike-hadoop/wiki/Aerospike-Server-Setup),
+though in production, Aerospike should be its own cluster.
 
 ### Hadoop Connector
 
