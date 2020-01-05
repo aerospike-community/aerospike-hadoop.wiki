@@ -43,7 +43,7 @@ real time web applications.
 
 ## Advantage of using Aerospike in a Hadoop Ecosystem
 
-Aerospike is a distributed database supporting key-value store and
+[Aerospike](https://www.aerospike.com) is a distributed database supporting key-value store and
 document-oriented data models. It supports sub-millisecond read-write
 latency even at petabyte scale, providing a distinct advantage as an
 operational cache in a hadoop ecosystem. Aerospike’s secondary indexing
