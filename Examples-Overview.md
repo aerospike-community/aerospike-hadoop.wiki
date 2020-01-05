@@ -1,5 +1,6 @@
 ## Aerospike Hadooop Connector Usage Examples
-In these hands-on examples, we first load the required test data into our Apache Hadoop cluster and our Aerospike server. We will then demonstrate the following examples.
+In these hands-on examples, we first [load the required test data](https://github.com/aerospike-community/aerospike-hadoop/wiki/Load-Test-Data)
+into our Apache Hadoop cluster and our Aerospike server. We will then demonstrate the following examples.
 
 ### Word count input from Aerospike
 
