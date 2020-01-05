@@ -54,7 +54,7 @@ reducer producing the final results per the `OutputCollector`.
 #### Key Terms for Implementing Map-Reduce
 
 These concepts are used to configure the map-reduce job in the [Job
-Driver](/docs/connectors/community/ashadoop/handson/examples/jobDriver.html).
+Driver](https://github.com/aerospike-community/aerospike-hadoop/wiki/Job-Driver-Configuration).
 
 *InputSplit:* Decide how to split the source data between the chosen
 number of mappers.  
