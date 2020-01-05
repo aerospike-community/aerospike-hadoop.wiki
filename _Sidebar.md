@@ -3,3 +3,4 @@
 Use Cases
 * [Real Time Bidding](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Bidding)
 * [Fraud Detection](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Fraud-Detection)
+* [Content Personalization](https://github.com/aerospike-community/aerospike-hadoop/wiki/Content-Personalization)
