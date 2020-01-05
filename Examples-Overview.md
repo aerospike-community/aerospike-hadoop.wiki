@@ -1,4 +1,7 @@
-## Word count input from Aerospike
+## Aerospike Hadooop Connector Usage Examples
+In these hands-on examples, we first load the required test data into our Apache Hadoop cluster and our Aerospike server. We will then demonstrate the following examples.
+
+### Word count input from Aerospike
 
 Read text data from records in Aerospike and count unique words in
 Hadoop, output results to HDFS.
@@ -15,7 +18,7 @@ $hadoop fs -cat /tmp/output/part*|more
 [Explore this example
 further.](/docs/connectors/community/ashadoop/handson/examples/wordCountInput.html)
 
-## Word count output to Aerospike
+### Word count output to Aerospike
 
 Read text data from file in HDFS, count unique words in Hadoop, output
 results to Aerospike.
@@ -34,7 +37,7 @@ results to Aerospike.
 [Explore this example
 further.](/docs/connectors/community/ashadoop/handson/examples/wordCountOutput.html)
 
-## Aggregating Integers
+### Aggregating Integers
 
 Read integer data from records in Aerospike and aggregate by key
 (arbitrarily chosen to be modulo 3163 of the value) - find count, min,
@@ -51,7 +54,7 @@ max and sum for each key. Write aggregation results to HDFS.
 [Explore this example
 further.](/docs/connectors/community/ashadoop/handson/examples/aggInput.html)
 
-## Sessionization & Joining
+### Sessionization & Joining
 
 This example comprises analyzing web server log files for identifying
 sessions, creating user profiles and joining example.
@@ -64,7 +67,7 @@ again extracted from web server logs (just like step 1) and then joined
 with userid profile data read from Aerospike, the joined data is
 re-written back to Aerospike into a new set.
 
-### Sessionization
+#### Sessionization
 
 Typical log line entries as shown below are used to extract session
 information.
@@ -81,7 +84,7 @@ information.
 | 1591365 | 897948422000 | 897949662000 | 195   |
 ```
 
-### Creating user profiles
+#### Creating user profiles
 
 Extract unique userid from log file data in HDFS, assign random age and
 gender and write to Aerospike.
@@ -96,7 +99,7 @@ gender and write to Aerospike.
 | 1597667 | 47  | 1     |
 ```
 
-### External Join
+#### External Join
 
 Sessionize same as part 1, read profile data from part 2, join the two
 and write result to new set in Aerospike.  
