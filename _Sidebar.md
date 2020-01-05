@@ -17,5 +17,5 @@ Use Cases
 * [Hadoop Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Hadoop-Cluster-Setup)
 * [Edge Node Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Edge-Node-Setup)
 * [Aerospike Server Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Aerospike-Server-Setup)
-
+* [Connector Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Connector-Setup)
 
