@@ -1,3 +1,9 @@
+## Setup
+Before we can get into building and running these examples from the
+source code, we need a standalone Apache Hadoop multi-node cluster,
+accessible from an edge node. In the [Test Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Test-Cluster-Setup)
+sections, we will achieve this topology and configuration.
+
 ## Aerospike Hadooop Connector Usage Examples
 In these hands-on examples, we first [load the required test data](https://github.com/aerospike-community/aerospike-hadoop/wiki/Load-Test-Data)
 into our Apache Hadoop cluster and our Aerospike server. We will then demonstrate the following examples.
@@ -118,8 +124,3 @@ and write result to new set in Aerospike.
 [Explore this example
 further.](https://github.com/aerospike-community/aerospike-hadoop/wiki/External-Join)
 
-#### Setup
-Before we can get into building and running these examples from the
-source code, we need a standalone Apache Hadoop multi-node cluster,
-accessible from an edge node. In the [Test Cluster Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Test-Cluster-Setup)
-sections, we will achieve this topology and configuration.
