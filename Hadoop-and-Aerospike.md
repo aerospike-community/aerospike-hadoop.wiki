@@ -52,7 +52,7 @@ capability further helps in extracting higher performance.
 ## Typical Use Cases
 
   - [Ad Targeting and Real-Time
-    Bidding](/docs/connectors/community/ashadoop/usecases/asForRTB.html)
+    Bidding](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Bidding)
   - [Fraud
     Detection](/docs/connectors/community/ashadoop/usecases/asForFraud.html)
   - [Content
