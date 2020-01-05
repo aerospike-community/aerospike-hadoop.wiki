@@ -2,4 +2,4 @@
 
 Use Cases
 * [Real Time Bidding](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Bidding)
-* xyz
+* [Fraud Detection](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Fraud-Detection)
