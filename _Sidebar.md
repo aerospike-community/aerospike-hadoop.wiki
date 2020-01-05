@@ -9,3 +9,4 @@ Use Cases
 * [Internet of Things](https://github.com/aerospike-community/aerospike-hadoop/wiki/Internet-of-Things)
 
 [Apache Hadoop Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-Overview)
+* [Map-Reduce Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Map-Reduce-Overview)
