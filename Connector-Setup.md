@@ -174,5 +174,5 @@ hdclient@ztg-client:~/aerospike-hadoop$
 ```
 
 We are now ready to test the
-[examples](https://github.com/aerospike-community/aerospike-hadoop/wiki/Examples) on
+[examples](https://github.com/aerospike-community/aerospike-hadoop/wiki/Examples-Overview) on
 our Apache Hadoop cluster.
