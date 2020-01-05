@@ -13,5 +13,5 @@ Use Cases
 * [Connector Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Connector-Overview)
 * [Examples Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Examples-Overview)
 
-[Hands On]()
+[Setup](https://github.com/aerospike-community/aerospike-hadoop/wiki/Setup)
 
