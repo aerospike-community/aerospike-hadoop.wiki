@@ -6,3 +6,4 @@ Use Cases
 * [Content Personalization](https://github.com/aerospike-community/aerospike-hadoop/wiki/Content-Personalization)
 * [Recommendation Engines](https://github.com/aerospike-community/aerospike-hadoop/wiki/Recommendation-Engines)
 * [Churn and Risk Analysis](https://github.com/aerospike-community/aerospike-hadoop/wiki/Churn-and-Risk-Analysis)
+* [Internet of Things](https://github.com/aerospike-community/aerospike-hadoop/wiki/Internet-of-Things)
