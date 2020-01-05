@@ -7,7 +7,7 @@ We will start by [installing a 3 node standalone Apache Hadoop cluster](https://
 
 ### Edge Node
 
-We will then install a 4th Edge Node. It will be configured to access
+We will then [install a 4th Edge Node](https://github.com/aerospike-community/aerospike-hadoop/wiki/Edge-Node-Setup). It will be configured to access
 the Apache Hadoop cluster and run map-reduce jobs on it.
 
 ### Aerospike Server
