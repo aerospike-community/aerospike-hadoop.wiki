@@ -7,3 +7,5 @@ Use Cases
 * [Recommendation Engines](https://github.com/aerospike-community/aerospike-hadoop/wiki/Recommendation-Engines)
 * [Churn and Risk Analysis](https://github.com/aerospike-community/aerospike-hadoop/wiki/Churn-and-Risk-Analysis)
 * [Internet of Things](https://github.com/aerospike-community/aerospike-hadoop/wiki/Internet-of-Things)
+
+[Apache Hadoop Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-Overview)
