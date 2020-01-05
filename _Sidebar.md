@@ -10,3 +10,4 @@ Use Cases
 
 [Apache Hadoop Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Apache-Hadoop-Overview)
 * [Map-Reduce Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Map-Reduce-Overview)
+* [Connector Overview](https://github.com/aerospike-community/aerospike-hadoop/wiki/Connector-Overview)
