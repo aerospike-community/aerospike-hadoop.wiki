@@ -54,12 +54,12 @@ capability further helps in extracting higher performance.
   - [Ad Targeting and Real-Time
     Bidding](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Bidding)
   - [Fraud
-    Detection](/docs/connectors/community/ashadoop/usecases/asForFraud.html)
+    Detection](https://github.com/aerospike-community/aerospike-hadoop/wiki/Real-Time-Fraud-Detection)
   - [Content
-    Personalization](/docs/connectors/community/ashadoop/usecases/asForContent.html)
+    Personalization](https://github.com/aerospike-community/aerospike-hadoop/wiki/Content-Personalization)
   - [Recommendation
-    Engines](/docs/connectors/community/ashadoop/usecases/asForRecoEngine.html)
+    Engines](https://github.com/aerospike-community/aerospike-hadoop/wiki/Recommendation-Engines)
   - [Customer Churn Analysis, Predictive Modelling and Risk
-    Analysis](/docs/connectors/community/ashadoop/usecases/asForChurn.html)
+    Analysis](https://github.com/aerospike-community/aerospike-hadoop/wiki/Churn-and-Risk-Analysis)
   - [Internet of
-    Things](/docs/connectors/community/ashadoop/usecases/asForIOT.html)
+    Things](https://github.com/aerospike-community/aerospike-hadoop/wiki/Internet-of-Things)
