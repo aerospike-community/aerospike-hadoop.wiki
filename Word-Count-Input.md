@@ -1,5 +1,3 @@
-### Word Count - Input
-
 In this example, we read `test:words` data from Aerospike, do a word
 count on the data and write the output to `HDFS` in `/tmp/output`.
 
@@ -16,7 +14,7 @@ before doing the word count.
 ~/aerospike-hadoop/examples/word_count_input/src/main/java/com/aerospike/hadoop/examples/wordcountinput/WordCountInput.java
 ```
 
-#### Steps to run the example:
+### Steps to run the example:
 
 ``` asciidoc
 hdclient@ztg-client:~/aerospike-hadoop$ cd ~
